@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:18:27.090Z",
+  "updated_at": "2026-11-29T08:56:26.162Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -619,6 +619,19 @@
     },
     {
       "spot": "porteau-cove",
+      "time": "2026-11-29T01:00",
+      "forecasted": 28,
+      "actual": 28,
+      "ratio": 1,
+      "source": "live-station",
+      "station": "Pam Rocks (Howe Sound entrance)",
+      "regime": "outflow",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-11-29T08:56:26.162Z"
+    },
+    {
+      "spot": "porteau-cove",
       "time": "2026-11-28T21:00",
       "forecasted": 29,
       "actual": 29,
@@ -1125,19 +1138,6 @@
       "checked_at": "2026-11-21T04:34:33.902Z"
     },
     {
-      "spot": "porteau-cove",
-      "time": "2026-11-20T12:00",
-      "forecasted": 2.9,
-      "actual": 8,
-      "ratio": 1.6,
-      "source": "live-station",
-      "station": "Pam Rocks (Howe Sound entrance)",
-      "regime": "calm",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-11-20T19:50:53.583Z"
-    },
-    {
       "spot": "white-rock-east",
       "time": "2026-11-04T10:00",
       "forecasted": 3.3,
@@ -1370,6 +1370,19 @@
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 56%, so spread between models likely explains some of the gap.",
       "checked_at": "2026-08-28T02:19:42.599Z"
+    },
+    {
+      "spot": "garry-point",
+      "time": "2026-11-29T01:00",
+      "forecasted": 9.3,
+      "actual": 8.9,
+      "ratio": 0.9569892473118279,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "mixed",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-11-29T08:56:26.162Z"
     },
     {
       "spot": "garry-point",
@@ -1877,19 +1890,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
       "checked_at": "2026-11-21T08:26:15.309Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-20T21:00",
-      "forecasted": 8.7,
-      "actual": 8.9,
-      "ratio": 1.0229885057471266,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "mixed",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-21T04:34:33.902Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -3180,6 +3180,19 @@
     },
     {
       "spot": "squamish-spit",
+      "time": "2026-11-29T01:00",
+      "forecasted": 6.7,
+      "actual": 9.4,
+      "ratio": 1.4029850746268657,
+      "source": "live-station",
+      "station": "Squamish terminal sensor (Kiteloop)",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
+      "checked_at": "2026-11-29T08:56:26.162Z"
+    },
+    {
+      "spot": "squamish-spit",
       "time": "2026-11-28T21:00",
       "forecasted": 7.9,
       "actual": 8.1,
@@ -3684,19 +3697,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
       "checked_at": "2026-11-12T04:40:01.084Z"
-    },
-    {
-      "spot": "squamish-spit",
-      "time": "2026-11-11T18:00",
-      "forecasted": 18.8,
-      "actual": 20.7,
-      "ratio": 1.101063829787234,
-      "source": "live-station",
-      "station": "Squamish terminal sensor (Kiteloop)",
-      "regime": "mixed",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-12T01:42:27.404Z"
     }
   ]
 }
