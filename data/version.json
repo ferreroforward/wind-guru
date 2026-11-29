@@ -1,5 +1,5 @@
 {
-  "version": "02d873a",
-  "message": "Full page: the Updated badge only shows when something is off (forecast over 14 hours old, or a spot with older or missing hours)",
-  "deployed_at": "2026-11-29T16:35:24Z"
+  "version": "6900cc0",
+  "message": "Merge branch 'now-prod'",
+  "deployed_at": "2026-11-29T16:43:28Z"
 }
