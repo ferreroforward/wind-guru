@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:24:29.571Z",
+  "updated_at": "2026-11-29T18:50:50.751Z",
   "window_days": 30,
   "threshold_kt": 12,
   "trained": "2026-11-01",
@@ -8,91 +8,91 @@
       "station": "Sand Heads",
       "learned": {
         "n": 724,
-        "mae_kt": 3.17,
-        "bias_kt": 1.55,
-        "windy_hours": 368,
+        "mae_kt": 3.18,
+        "bias_kt": 1.59,
+        "windy_hours": 351,
         "caught": 0.89,
-        "false_alarms": 0.17,
-        "brier": 0.116,
+        "false_alarms": 0.18,
+        "brier": 0.114,
         "brier_climatology": 0.25,
         "reliability": [
           {
             "range": "0-20%",
-            "n": 195,
+            "n": 209,
             "said": 0.08,
             "happened": 0.06
           },
           {
             "range": "20-40%",
-            "n": 97,
+            "n": 99,
             "said": 0.29,
-            "happened": 0.16
+            "happened": 0.15
           },
           {
             "range": "40-60%",
-            "n": 74,
+            "n": 71,
             "said": 0.49,
-            "happened": 0.46
+            "happened": 0.44
           },
           {
             "range": "60-80%",
-            "n": 76,
+            "n": 74,
             "said": 0.71,
-            "happened": 0.67
+            "happened": 0.66
           },
           {
             "range": "80-100%",
-            "n": 282,
+            "n": 271,
             "said": 0.96,
             "happened": 0.9
           }
         ]
       },
       "plain_average": {
-        "mae_kt": 2.96,
+        "mae_kt": 2.92,
         "caught": 0.7
       },
       "recent": {
-        "bias_kt": 1.58,
-        "offset_kt": -0.98,
-        "sigma_scale": 1.06,
-        "hours_bias": 163,
-        "hours_spread": 650
+        "bias_kt": 1.52,
+        "offset_kt": -0.94,
+        "sigma_scale": 1.07,
+        "hours_bias": 161,
+        "hours_spread": 648
       }
     },
     "erwin": {
       "station": "Point Atkinson",
       "learned": {
         "n": 725,
-        "mae_kt": 3.88,
-        "bias_kt": 1.29,
-        "windy_hours": 257,
-        "caught": 0.86,
+        "mae_kt": 3.83,
+        "bias_kt": 1.22,
+        "windy_hours": 250,
+        "caught": 0.87,
         "false_alarms": 0.2,
-        "brier": 0.095,
-        "brier_climatology": 0.229,
+        "brier": 0.089,
+        "brier_climatology": 0.226,
         "reliability": [
           {
             "range": "0-20%",
-            "n": 324,
-            "said": 0.04,
-            "happened": 0.02
+            "n": 343,
+            "said": 0.03,
+            "happened": 0.01
           },
           {
             "range": "20-40%",
-            "n": 85,
+            "n": 75,
             "said": 0.3,
-            "happened": 0.22
+            "happened": 0.24
           },
           {
             "range": "40-60%",
-            "n": 78,
+            "n": 70,
             "said": 0.5,
-            "happened": 0.4
+            "happened": 0.37
           },
           {
             "range": "60-80%",
-            "n": 93,
+            "n": 92,
             "said": 0.7,
             "happened": 0.72
           },
@@ -105,127 +105,127 @@
         ]
       },
       "plain_average": {
-        "mae_kt": 5.51,
+        "mae_kt": 5.42,
         "caught": 0.17
       },
       "recent": {
-        "bias_kt": 1.25,
-        "offset_kt": -0.73,
-        "sigma_scale": 1.07,
+        "bias_kt": 1.09,
+        "offset_kt": -0.63,
+        "sigma_scale": 1.08,
         "hours_bias": 140,
-        "hours_spread": 469
+        "hours_spread": 451
       }
     },
     "tsaw": {
       "station": "Tsawwassen Ferry Terminal",
       "learned": {
         "n": 725,
-        "mae_kt": 2.76,
-        "bias_kt": 0.88,
-        "windy_hours": 283,
-        "caught": 0.87,
-        "false_alarms": 0.21,
-        "brier": 0.1,
-        "brier_climatology": 0.238,
+        "mae_kt": 2.73,
+        "bias_kt": 0.89,
+        "windy_hours": 269,
+        "caught": 0.88,
+        "false_alarms": 0.22,
+        "brier": 0.096,
+        "brier_climatology": 0.233,
         "reliability": [
           {
             "range": "0-20%",
-            "n": 332,
-            "said": 0.06,
-            "happened": 0.05
+            "n": 347,
+            "said": 0.05,
+            "happened": 0.04
           },
           {
             "range": "20-40%",
-            "n": 61,
+            "n": 58,
             "said": 0.29,
-            "happened": 0.2
+            "happened": 0.21
           },
           {
             "range": "40-60%",
-            "n": 57,
+            "n": 54,
             "said": 0.51,
-            "happened": 0.39
+            "happened": 0.35
           },
           {
             "range": "60-80%",
-            "n": 76,
+            "n": 71,
             "said": 0.69,
-            "happened": 0.68
+            "happened": 0.66
           },
           {
             "range": "80-100%",
-            "n": 199,
+            "n": 195,
             "said": 0.94,
             "happened": 0.9
           }
         ]
       },
       "plain_average": {
-        "mae_kt": 3.94,
-        "caught": 0.36
+        "mae_kt": 3.85,
+        "caught": 0.38
       },
       "recent": {
-        "bias_kt": 0.74,
-        "offset_kt": -0.46,
+        "bias_kt": 0.6,
+        "offset_kt": -0.36,
         "sigma_scale": 1,
-        "hours_bias": 166,
-        "hours_spread": 596
+        "hours_bias": 147,
+        "hours_spread": 578
       }
     },
     "pamrocks": {
       "station": "Pam Rocks",
       "learned": {
         "n": 725,
-        "mae_kt": 4.77,
-        "bias_kt": -1.53,
-        "windy_hours": 377,
-        "caught": 0.66,
-        "false_alarms": 0.19,
-        "brier": 0.171,
+        "mae_kt": 4.84,
+        "bias_kt": -1.52,
+        "windy_hours": 370,
+        "caught": 0.64,
+        "false_alarms": 0.21,
+        "brier": 0.177,
         "brier_climatology": 0.25,
         "reliability": [
           {
             "range": "0-20%",
-            "n": 233,
+            "n": 237,
             "said": 0.08,
-            "happened": 0.16
+            "happened": 0.17
           },
           {
             "range": "20-40%",
             "n": 113,
             "said": 0.3,
-            "happened": 0.42
+            "happened": 0.43
           },
           {
             "range": "40-60%",
-            "n": 116,
+            "n": 121,
             "said": 0.48,
-            "happened": 0.61
+            "happened": 0.59
           },
           {
             "range": "60-80%",
-            "n": 91,
-            "said": 0.7,
-            "happened": 0.76
+            "n": 88,
+            "said": 0.69,
+            "happened": 0.73
           },
           {
             "range": "80-100%",
-            "n": 172,
+            "n": 166,
             "said": 0.9,
             "happened": 0.88
           }
         ]
       },
       "plain_average": {
-        "mae_kt": 8.09,
+        "mae_kt": 8.03,
         "caught": 0.08
       },
       "recent": {
-        "bias_kt": -3.21,
-        "offset_kt": 1.96,
-        "sigma_scale": 1.25,
-        "hours_bias": 157,
-        "hours_spread": 707
+        "bias_kt": -2.95,
+        "offset_kt": 1.79,
+        "sigma_scale": 1.28,
+        "hours_bias": 154,
+        "hours_spread": 705
       }
     }
   }
