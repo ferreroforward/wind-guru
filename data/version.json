@@ -1,5 +1,5 @@
 {
-  "version": "4c82eca",
-  "message": "Now page: best spot uses the full page's odds and hour ranking, shows every hour as the full page does (wind to gust, offshore ⚠️, outflow ⬇️, same percent and colours)",
-  "deployed_at": "2026-11-13T15:51:46Z"
+  "version": "02d873a",
+  "message": "Full page: the Updated badge only shows when something is off (forecast over 14 hours old, or a spot with older or missing hours)",
+  "deployed_at": "2026-11-29T16:35:24Z"
 }
