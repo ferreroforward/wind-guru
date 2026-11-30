@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:14:17.144Z",
+  "generated_at": "2026-11-30T01:39:58.802Z",
   "min_samples": 2,
   "min_rider_reports": 5,
   "min_rider_days": 2,
@@ -32,6 +32,14 @@
         "multiplier": 1.01,
         "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 101% of what was forecasted (rider reports weighted 3x a station check)."
       },
+      "synoptic": {
+        "sample_size": 12,
+        "rider_reports": 0,
+        "live_checks": 12,
+        "avg_ratio": 1.11,
+        "multiplier": 1.11,
+        "note": "Based on 12 synoptic data points (0 rider reports, 12 live-station checks): actual wind averaged 111% of what was forecasted (rider reports weighted 3x a station check)."
+      },
       "outflow": {
         "sample_size": 14,
         "rider_reports": 0,
@@ -39,14 +47,6 @@
         "avg_ratio": 0.99,
         "multiplier": 0.99,
         "note": "Based on 14 outflow data points (0 rider reports, 14 live-station checks): actual wind averaged 99% of what was forecasted (rider reports weighted 3x a station check)."
-      },
-      "synoptic": {
-        "sample_size": 11,
-        "rider_reports": 0,
-        "live_checks": 11,
-        "avg_ratio": 1.12,
-        "multiplier": 1.12,
-        "note": "Based on 11 synoptic data points (0 rider reports, 11 live-station checks): actual wind averaged 112% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "calm": {
         "sample_size": 3,
