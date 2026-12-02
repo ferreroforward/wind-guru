@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:43:25.705Z",
+  "updated_at": "2026-12-02T10:32:14.176Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-02T03:00",
+      "forecasted": 6.8,
+      "actual": 9.9,
+      "ratio": 1.4558823529411766,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-02T10:32:14.176Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-01T08:00",
       "forecasted": 6.6,
       "actual": 15,
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-23T09:18:15.626Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-22T21:00",
-      "forecasted": 16.7,
-      "actual": 15,
-      "ratio": 0.8982035928143713,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-23T04:26:35.326Z"
     },
     {
       "spot": "tsawwassen-south",
