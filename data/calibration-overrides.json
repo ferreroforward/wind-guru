@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:35:45.915Z",
+  "generated_at": "2026-12-04T02:09:00.459Z",
   "min_samples": 2,
   "min_rider_reports": 5,
   "min_rider_days": 2,
@@ -23,12 +23,12 @@
         "note": "Based on 11 synoptic data points (0 rider reports, 11 live-station checks): actual wind averaged 109% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "outflow": {
-        "sample_size": 15,
+        "sample_size": 14,
         "rider_reports": 0,
-        "live_checks": 15,
-        "avg_ratio": 0.91,
-        "multiplier": 0.91,
-        "note": "Based on 15 outflow data points (0 rider reports, 15 live-station checks): actual wind averaged 91% of what was forecasted (rider reports weighted 3x a station check)."
+        "live_checks": 14,
+        "avg_ratio": 0.9,
+        "multiplier": 0.9,
+        "note": "Based on 14 outflow data points (0 rider reports, 14 live-station checks): actual wind averaged 90% of what was forecasted (rider reports weighted 3x a station check)."
       }
     },
     "squamish-spit": {
