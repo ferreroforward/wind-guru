@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T16:56:48.344Z",
+  "updated_at": "2026-12-05T20:11:12.004Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -96,6 +96,19 @@
       "station": "White Rock, BC",
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-15T03:05:00.396Z"
+    },
+    {
+      "spot": "erwin-park",
+      "time": "2026-12-05T13:00",
+      "forecasted": 1.4,
+      "actual": 8,
+      "ratio": 1.6,
+      "source": "live-station",
+      "station": "Point Atkinson",
+      "regime": "calm",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-05T20:11:12.004Z"
     },
     {
       "spot": "erwin-park",
@@ -605,17 +618,17 @@
       "checked_at": "2026-11-16T14:56:06.470Z"
     },
     {
-      "spot": "erwin-park",
-      "time": "2026-11-16T01:00",
-      "forecasted": 2.4,
-      "actual": 15,
-      "ratio": 3,
+      "spot": "porteau-cove",
+      "time": "2026-12-05T13:00",
+      "forecasted": 0,
+      "actual": 11.1,
+      "ratio": 2.2199999999999998,
       "source": "live-station",
-      "station": "Point Atkinson",
+      "station": "Pam Rocks (Howe Sound entrance)",
       "regime": "calm",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-11-16T08:08:33.237Z"
+      "checked_at": "2026-12-05T20:11:12.004Z"
     },
     {
       "spot": "porteau-cove",
@@ -1125,19 +1138,6 @@
       "checked_at": "2026-11-24T07:22:20.537Z"
     },
     {
-      "spot": "porteau-cove",
-      "time": "2026-11-23T21:00",
-      "forecasted": 20.2,
-      "actual": 22.9,
-      "ratio": 1.1336633663366336,
-      "source": "live-station",
-      "station": "Pam Rocks (Howe Sound entrance)",
-      "regime": "outflow",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-24T04:28:31.810Z"
-    },
-    {
       "spot": "white-rock-east",
       "time": "2026-11-04T10:00",
       "forecasted": 3.3,
@@ -1370,6 +1370,19 @@
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 56%, so spread between models likely explains some of the gap.",
       "checked_at": "2026-08-28T02:19:42.599Z"
+    },
+    {
+      "spot": "garry-point",
+      "time": "2026-12-05T13:00",
+      "forecasted": 10,
+      "actual": 12.1,
+      "ratio": 1.21,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-05T20:11:12.004Z"
     },
     {
       "spot": "garry-point",
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-25T03:12:21.040Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-24T16:00",
-      "forecasted": 20.3,
-      "actual": 18.1,
-      "ratio": 0.8916256157635468,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-24T23:44:50.993Z"
     },
     {
       "spot": "tsawwassen-south",
