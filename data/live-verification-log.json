@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:57:30.162Z",
+  "updated_at": "2026-12-05T09:20:41.525Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-05T02:00",
+      "forecasted": 8.5,
+      "actual": 9.9,
+      "ratio": 1.1647058823529413,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "mixed",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-05T09:20:41.525Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-04T21:00",
       "forecasted": 5.9,
       "actual": 12.1,
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-24T22:11:21.145Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-24T07:00",
-      "forecasted": 24.5,
-      "actual": 22,
-      "ratio": 0.8979591836734694,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-24T14:21:38.379Z"
     },
     {
       "spot": "tsawwassen-south",
