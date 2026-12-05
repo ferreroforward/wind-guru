@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:07:34.082Z",
+  "updated_at": "2026-12-05T04:57:30.162Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -96,6 +96,19 @@
       "station": "White Rock, BC",
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-15T03:05:00.396Z"
+    },
+    {
+      "spot": "erwin-park",
+      "time": "2026-12-04T21:00",
+      "forecasted": 0,
+      "actual": 8.9,
+      "ratio": 1.78,
+      "source": "live-station",
+      "station": "Point Atkinson",
+      "regime": "calm",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-05T04:57:30.162Z"
     },
     {
       "spot": "erwin-park",
@@ -603,19 +616,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
       "checked_at": "2026-11-15T23:36:52.862Z"
-    },
-    {
-      "spot": "erwin-park",
-      "time": "2026-11-15T11:00",
-      "forecasted": 7.6,
-      "actual": 14,
-      "ratio": 1.842105263157895,
-      "source": "live-station",
-      "station": "Point Atkinson",
-      "regime": "outflow",
-      "mismatch": true,
-      "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
-      "checked_at": "2026-11-15T18:58:16.703Z"
     },
     {
       "spot": "porteau-cove",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-04T21:00",
+      "forecasted": 5.9,
+      "actual": 12.1,
+      "ratio": 2.0508474576271185,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-05T04:57:30.162Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-04T03:00",
       "forecasted": 10.2,
       "actual": 6,
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-24T14:21:38.379Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-24T04:00",
-      "forecasted": 23.8,
-      "actual": 20,
-      "ratio": 0.8403361344537815,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-24T11:12:34.994Z"
     },
     {
       "spot": "tsawwassen-south",
