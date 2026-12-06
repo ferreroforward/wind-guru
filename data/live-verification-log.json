@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:11:24.070Z",
+  "updated_at": "2026-12-06T22:46:15.872Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -96,6 +96,19 @@
       "station": "White Rock, BC",
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-15T03:05:00.396Z"
+    },
+    {
+      "spot": "erwin-park",
+      "time": "2026-12-06T15:00",
+      "forecasted": 3.8,
+      "actual": 14,
+      "ratio": 2.8,
+      "source": "live-station",
+      "station": "Point Atkinson",
+      "regime": "calm",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-06T22:46:15.872Z"
     },
     {
       "spot": "erwin-park",
@@ -603,19 +616,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
       "checked_at": "2026-11-20T19:50:53.583Z"
-    },
-    {
-      "spot": "erwin-park",
-      "time": "2026-11-19T15:00",
-      "forecasted": 2,
-      "actual": 8.9,
-      "ratio": 1.78,
-      "source": "live-station",
-      "station": "Point Atkinson",
-      "regime": "calm",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-11-19T22:34:26.521Z"
     },
     {
       "spot": "porteau-cove",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-06T15:00",
+      "forecasted": 11.8,
+      "actual": 12.1,
+      "ratio": 1.0254237288135593,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-06T22:46:15.872Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-06T13:00",
       "forecasted": 11.9,
       "actual": 15,
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-25T21:27:14.576Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-25T10:00",
-      "forecasted": 21.7,
-      "actual": 19,
-      "ratio": 0.8755760368663594,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-25T17:05:31.331Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -3180,6 +3180,19 @@
     },
     {
       "spot": "squamish-spit",
+      "time": "2026-12-06T15:00",
+      "forecasted": 4.8,
+      "actual": 11.3,
+      "ratio": 2.2600000000000002,
+      "source": "live-station",
+      "station": "Squamish terminal sensor (Kiteloop)",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
+      "checked_at": "2026-12-06T22:46:15.872Z"
+    },
+    {
+      "spot": "squamish-spit",
       "time": "2026-12-06T13:00",
       "forecasted": 5.9,
       "actual": 12.8,
@@ -3684,19 +3697,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
       "checked_at": "2026-11-14T23:27:07.267Z"
-    },
-    {
-      "spot": "squamish-spit",
-      "time": "2026-11-14T13:00",
-      "forecasted": 9.4,
-      "actual": 3.8,
-      "ratio": 0.40425531914893614,
-      "source": "live-station",
-      "station": "Squamish terminal sensor (Kiteloop)",
-      "regime": "mixed",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-11-14T20:51:13.262Z"
     }
   ]
 }
