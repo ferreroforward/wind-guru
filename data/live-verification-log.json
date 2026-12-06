@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:18:18.565Z",
+  "updated_at": "2026-12-06T04:37:26.105Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -619,6 +619,19 @@
     },
     {
       "spot": "porteau-cove",
+      "time": "2026-12-05T21:00",
+      "forecasted": 0,
+      "actual": 15.9,
+      "ratio": 3.18,
+      "source": "live-station",
+      "station": "Pam Rocks (Howe Sound entrance)",
+      "regime": "calm",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-06T04:37:26.105Z"
+    },
+    {
+      "spot": "porteau-cove",
       "time": "2026-12-05T13:00",
       "forecasted": 0,
       "actual": 11.1,
@@ -1125,19 +1138,6 @@
       "checked_at": "2026-11-24T11:12:34.994Z"
     },
     {
-      "spot": "porteau-cove",
-      "time": "2026-11-24T00:00",
-      "forecasted": 23.2,
-      "actual": 24.1,
-      "ratio": 1.038793103448276,
-      "source": "live-station",
-      "station": "Pam Rocks (Howe Sound entrance)",
-      "regime": "outflow",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-24T07:22:20.537Z"
-    },
-    {
       "spot": "white-rock-east",
       "time": "2026-11-04T10:00",
       "forecasted": 3.3,
@@ -1370,6 +1370,19 @@
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 56%, so spread between models likely explains some of the gap.",
       "checked_at": "2026-08-28T02:19:42.599Z"
+    },
+    {
+      "spot": "garry-point",
+      "time": "2026-12-05T21:00",
+      "forecasted": 6.6,
+      "actual": 8,
+      "ratio": 1.2121212121212122,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-06T04:37:26.105Z"
     },
     {
       "spot": "garry-point",
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-25T09:58:58.082Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-24T22:00",
-      "forecasted": 27.1,
-      "actual": 29,
-      "ratio": 1.070110701107011,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-25T05:53:41.739Z"
     },
     {
       "spot": "tsawwassen-south",
