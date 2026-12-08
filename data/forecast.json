@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T19:26:10.320Z",
-  "generated_at_label": "Tue, Dec 8, 12:26 PM",
+  "generated_at": "2026-12-08T19:28:03.738Z",
+  "generated_at_label": "Tue, Dec 8, 12:28 PM",
   "models_used": [
     "HRRR 3km (NOAA), then GFS",
     "ECMWF 25km",
@@ -433,6 +433,32 @@
     }
   },
   "calibration_overrides": {
+    "tsawwassen-south": {
+      "general": {
+        "sample_size": 20,
+        "rider_reports": 5,
+        "live_checks": 15,
+        "avg_ratio": 0.98,
+        "multiplier": 0.98,
+        "note": "Based on 20 total data points (5 rider reports, 15 live-station checks): actual wind averaged 98% of what was forecasted (rider reports weighted 3x a station check)."
+      },
+      "mixed": {
+        "sample_size": 7,
+        "rider_reports": 0,
+        "live_checks": 7,
+        "avg_ratio": 1.47,
+        "multiplier": 1.39,
+        "note": "Based on 7 mixed data points (0 rider reports, 7 live-station checks): actual wind averaged 147% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 7 data points so far -- the raw ratio would be 147%, softened to a 139% multiplier until more reports come in."
+      },
+      "synoptic": {
+        "sample_size": 17,
+        "rider_reports": 0,
+        "live_checks": 17,
+        "avg_ratio": 0.97,
+        "multiplier": 0.97,
+        "note": "Based on 17 synoptic data points (0 rider reports, 17 live-station checks): actual wind averaged 97% of what was forecasted (rider reports weighted 3x a station check)."
+      }
+    },
     "white-rock-east": {
       "general": {
         "sample_size": 13,
@@ -591,32 +617,6 @@
         "note": "Based on 3 mixed data points (0 rider reports, 3 live-station checks): actual wind averaged 159% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 3 data points so far -- the raw ratio would be 159%, softened to a 130% multiplier until more reports come in."
       }
     },
-    "tsawwassen-south": {
-      "general": {
-        "sample_size": 20,
-        "rider_reports": 0,
-        "live_checks": 20,
-        "avg_ratio": 1.16,
-        "multiplier": 1.16,
-        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 116% of what was forecasted (rider reports weighted 3x a station check)."
-      },
-      "mixed": {
-        "sample_size": 7,
-        "rider_reports": 0,
-        "live_checks": 7,
-        "avg_ratio": 1.47,
-        "multiplier": 1.39,
-        "note": "Based on 7 mixed data points (0 rider reports, 7 live-station checks): actual wind averaged 147% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 7 data points so far -- the raw ratio would be 147%, softened to a 139% multiplier until more reports come in."
-      },
-      "synoptic": {
-        "sample_size": 17,
-        "rider_reports": 0,
-        "live_checks": 17,
-        "avg_ratio": 0.97,
-        "multiplier": 0.97,
-        "note": "Based on 17 synoptic data points (0 rider reports, 17 live-station checks): actual wind averaged 97% of what was forecasted (rider reports weighted 3x a station check)."
-      }
-    },
     "crescent-beach": {
       "general": {
         "sample_size": 7,
@@ -662,8 +662,8 @@
       "match_deg": 45,
       "spots": {
         "tsawwassen-south": {
-          "reports": 4,
-          "matched": 4,
+          "reports": 5,
+          "matched": 5,
           "hit_rate": 1
         },
         "white-rock-east": {
@@ -807,6 +807,13 @@
     }
   },
   "weed_reports": {
+    "tsawwassen-south": {
+      "level": "some",
+      "date": "2026-12-08",
+      "time": "12:00",
+      "reports": 1,
+      "issue_number": 215
+    },
     "boundary-bay": {
       "level": "some",
       "date": "2026-12-06",
@@ -881,14 +888,14 @@
     }
   },
   "surface_observations": {
-    "updated_at": "2026-12-08T19:26:10.320Z",
+    "updated_at": "2026-12-08T19:28:03.738Z",
     "board_source_url": "https://wtfbc.ca/swob.php",
     "stations": [
       {
         "name": "Squamish terminal sensor (Kiteloop)",
         "source_url": "https://kiteloop.vercel.app/",
         "observed_local_time": "12:23",
-        "observed_age_min": 3,
+        "observed_age_min": 5,
         "temp_c": null,
         "direction_label": "S",
         "speed_kt": 0.7,
@@ -899,7 +906,7 @@
         "name": "Pam Rocks (Howe Sound entrance)",
         "source_url": null,
         "observed_local_time": "11:00",
-        "observed_age_min": 86,
+        "observed_age_min": 88,
         "temp_c": null,
         "direction_label": "S",
         "speed_kt": 8.9,
@@ -910,7 +917,7 @@
         "name": "Jericho Sailing Centre (beach)",
         "source_url": "https://jsca.bc.ca/services/weather/",
         "observed_local_time": "13:00",
-        "observed_age_min": -33,
+        "observed_age_min": -32,
         "temp_c": null,
         "direction_label": "SSE",
         "speed_kt": 4.3,
@@ -921,7 +928,7 @@
         "name": "Sand Heads",
         "source_url": null,
         "observed_local_time": "11:00",
-        "observed_age_min": 87,
+        "observed_age_min": 88,
         "temp_c": null,
         "direction_label": "SSE",
         "speed_kt": 18.1,
@@ -932,7 +939,7 @@
         "name": "Point Atkinson",
         "source_url": null,
         "observed_local_time": "11:00",
-        "observed_age_min": 87,
+        "observed_age_min": 89,
         "temp_c": null,
         "direction_label": "E",
         "speed_kt": 8,
@@ -943,7 +950,7 @@
         "name": "Halibut Bank Buoy",
         "source_url": "https://weather.gc.ca/past_conditions/index_e.html?station=46146",
         "observed_local_time": "12:00",
-        "observed_age_min": 26,
+        "observed_age_min": 28,
         "temp_c": null,
         "direction_label": "SE",
         "speed_kt": 10.3,
@@ -954,7 +961,7 @@
         "name": "English Bay buoy",
         "source_url": "https://weather.gc.ca/past_conditions/index_e.html?station=46304",
         "observed_local_time": "12:00",
-        "observed_age_min": 26,
+        "observed_age_min": 28,
         "temp_c": null,
         "direction_label": "SE",
         "speed_kt": 14,
@@ -974,17 +981,17 @@
       {
         "name": "Squamish Airport",
         "source_url": "https://dd.weather.gc.ca/today/observations/swob-ml/latest/CWSK-AUTO-minute-swob.xml",
-        "observed_local_time": "12:25 pm",
+        "observed_local_time": "12:27 pm",
         "temp_c": 7,
         "direction_label": "SE",
         "speed_kt": 4,
-        "gust_kt": 5,
+        "gust_kt": null,
         "source": "wtfbc"
       },
       {
         "name": "Whistler",
         "source_url": "https://spaces.navcanada.ca/workspace/metcam?search=TM07",
-        "observed_local_time": "12:19 pm",
+        "observed_local_time": "12:24 pm",
         "temp_c": 3,
         "direction_label": "S",
         "speed_kt": 5,
@@ -1002,7 +1009,7 @@
     }
   },
   "howe_sound_pressure": {
-    "updated_at": "2026-12-08T19:26:10.320Z",
+    "updated_at": "2026-12-08T19:28:03.738Z",
     "source": "EC SWOB hourly sea level pressure (0.1 hPa)",
     "observed": [
       {
@@ -12969,7 +12976,7 @@
         "checked_hour": "2026-12-08T12:00",
         "station": "Squamish terminal sensor (Kiteloop)",
         "observed_local_time": "12:23",
-        "observed_age_min": 3,
+        "observed_age_min": 5,
         "forecasted_kt": 12.3,
         "live_kt": 0.7,
         "live_gust_kt": 3.2,
@@ -27093,7 +27100,7 @@
         "checked_hour": "2026-12-08T12:00",
         "station": "Pam Rocks (Howe Sound entrance)",
         "observed_local_time": "11:00",
-        "observed_age_min": 86,
+        "observed_age_min": 88,
         "forecasted_kt": 7,
         "live_kt": 8.9,
         "live_gust_kt": 20,
@@ -39292,7 +39299,7 @@
         "checked_hour": "2026-12-08T12:00",
         "station": "Jericho Sailing Centre (beach)",
         "observed_local_time": "13:00",
-        "observed_age_min": -33,
+        "observed_age_min": -32,
         "forecasted_kt": 9.2,
         "live_kt": 4.3,
         "live_gust_kt": 9.6,
@@ -51909,7 +51916,7 @@
         "checked_hour": "2026-12-08T12:00",
         "station": "Sand Heads",
         "observed_local_time": "11:00",
-        "observed_age_min": 87,
+        "observed_age_min": 88,
         "forecasted_kt": 13.9,
         "live_kt": 18.1,
         "live_gust_kt": 22.9,
@@ -115874,7 +115881,7 @@
         "checked_hour": "2026-12-08T12:00",
         "station": "Point Atkinson",
         "observed_local_time": "11:00",
-        "observed_age_min": 87,
+        "observed_age_min": 89,
         "forecasted_kt": 4.8,
         "live_kt": 8,
         "live_gust_kt": 15.9,
