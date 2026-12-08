@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:58:20.196Z",
+  "updated_at": "2026-12-08T15:03:59.187Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -96,6 +96,19 @@
       "station": "White Rock, BC",
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-15T03:05:00.396Z"
+    },
+    {
+      "spot": "erwin-park",
+      "time": "2026-12-08T08:00",
+      "forecasted": 4.5,
+      "actual": 15,
+      "ratio": 3,
+      "source": "live-station",
+      "station": "Point Atkinson",
+      "regime": "calm",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-08T15:03:59.187Z"
     },
     {
       "spot": "erwin-park",
@@ -603,19 +616,6 @@
       "mismatch": true,
       "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
       "checked_at": "2026-11-24T01:07:55.020Z"
-    },
-    {
-      "spot": "erwin-park",
-      "time": "2026-11-23T15:00",
-      "forecasted": 8.1,
-      "actual": 19,
-      "ratio": 2.345679012345679,
-      "source": "live-station",
-      "station": "Point Atkinson",
-      "regime": "outflow",
-      "mismatch": true,
-      "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
-      "checked_at": "2026-11-23T22:37:09.090Z"
     },
     {
       "spot": "porteau-cove",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-08T08:00",
+      "forecasted": 14.5,
+      "actual": 20,
+      "ratio": 1.3793103448275863,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": true,
+      "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 73%, so spread between models likely explains some of the gap.",
+      "checked_at": "2026-12-08T15:03:59.187Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-08T04:00",
       "forecasted": 19.8,
       "actual": 22.9,
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-27T20:56:59.445Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-11-27T09:00",
-      "forecasted": 15.2,
-      "actual": 13,
-      "ratio": 0.8552631578947368,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-27T16:36:02.178Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -3180,6 +3180,19 @@
     },
     {
       "spot": "squamish-spit",
+      "time": "2026-12-08T08:00",
+      "forecasted": 7.5,
+      "actual": 4.9,
+      "ratio": 0.6533333333333334,
+      "source": "live-station",
+      "station": "Squamish terminal sensor (Kiteloop)",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
+      "checked_at": "2026-12-08T15:03:59.187Z"
+    },
+    {
+      "spot": "squamish-spit",
       "time": "2026-12-08T04:00",
       "forecasted": 9.6,
       "actual": 20.5,
@@ -3684,19 +3697,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-15T18:58:16.703Z"
-    },
-    {
-      "spot": "squamish-spit",
-      "time": "2026-11-15T06:00",
-      "forecasted": 14.6,
-      "actual": 18.7,
-      "ratio": 1.2808219178082192,
-      "source": "live-station",
-      "station": "Squamish terminal sensor (Kiteloop)",
-      "regime": "mixed",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-11-15T13:38:22.529Z"
     }
   ]
 }
