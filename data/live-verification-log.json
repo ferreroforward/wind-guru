@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T00:33:25.245Z",
+  "updated_at": "2026-12-10T00:54:25.826Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -108,7 +108,7 @@
       "regime": "outflow",
       "mismatch": true,
       "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
-      "checked_at": "2026-12-10T00:33:25.245Z"
+      "checked_at": "2026-12-10T00:54:25.826Z"
     },
     {
       "spot": "erwin-park",
@@ -628,7 +628,7 @@
       "regime": "outflow",
       "mismatch": true,
       "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured. MSLP had already flagged this hour as uncertain.",
-      "checked_at": "2026-12-10T00:33:25.245Z"
+      "checked_at": "2026-12-10T00:54:25.826Z"
     },
     {
       "spot": "porteau-cove",
@@ -1382,7 +1382,7 @@
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-10T00:33:25.245Z"
+      "checked_at": "2026-12-10T00:54:25.826Z"
     },
     {
       "spot": "garry-point",
@@ -1894,15 +1894,15 @@
     {
       "spot": "tsawwassen-south",
       "time": "2026-12-09T17:00",
-      "forecasted": 18.5,
+      "forecasted": 17.8,
       "actual": 17.8,
-      "ratio": 0.9621621621621622,
+      "ratio": 1,
       "source": "live-station",
       "station": "Tsawwassen Ferry Terminal",
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-10T00:33:25.245Z"
+      "checked_at": "2026-12-10T00:54:25.826Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2662,14 +2662,14 @@
       "spot": "jericho-spanish-banks",
       "time": "2026-12-09T17:00",
       "forecasted": 12.9,
-      "actual": 8,
-      "ratio": 0.6201550387596899,
+      "actual": 7.8,
+      "ratio": 0.6046511627906976,
       "source": "live-station",
-      "station": "Jericho Sailing Centre",
+      "station": "Jericho Sailing Centre (beach)",
       "regime": "mixed",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-12-10T00:33:25.245Z"
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
+      "checked_at": "2026-12-10T00:54:25.826Z"
     },
     {
       "spot": "jericho-spanish-banks",
