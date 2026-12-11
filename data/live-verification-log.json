@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:28:29.600Z",
+  "updated_at": "2026-12-11T17:54:37.451Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-11T10:00",
+      "forecasted": 17,
+      "actual": 17.1,
+      "ratio": 1.0058823529411764,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-11T17:54:37.451Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-11T09:00",
       "forecasted": 16.5,
       "actual": 18.1,
@@ -1879,17 +1892,17 @@
       "checked_at": "2026-12-05T16:56:48.344Z"
     },
     {
-      "spot": "garry-point",
-      "time": "2026-12-05T02:00",
-      "forecasted": 8.5,
-      "actual": 9.9,
-      "ratio": 1.1647058823529413,
+      "spot": "tsawwassen-south",
+      "time": "2026-12-11T10:00",
+      "forecasted": 12.8,
+      "actual": 15.1,
+      "ratio": 1.1796875,
       "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "mixed",
+      "station": "Tsawwassen Ferry Terminal",
+      "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-05T09:20:41.525Z"
+      "checked_at": "2026-12-11T17:54:37.451Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2399,19 +2412,6 @@
       "checked_at": "2026-10-20T15:40:51.500Z"
     },
     {
-      "spot": "tsawwassen-south",
-      "time": "2026-10-19T23:00",
-      "forecasted": 8,
-      "actual": 10.3,
-      "ratio": 1.2875,
-      "source": "live-station",
-      "station": "Tsawwassen Ferry Terminal",
-      "regime": "mixed",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-10-20T06:12:08.948Z"
-    },
-    {
       "spot": "crescent-beach",
       "time": "2026-11-04T10:00",
       "forecasted": 6.2,
@@ -2657,6 +2657,19 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-29T20:09:05.755Z"
+    },
+    {
+      "spot": "jericho-spanish-banks",
+      "time": "2026-12-11T10:00",
+      "forecasted": 12.9,
+      "actual": 11.3,
+      "ratio": 0.875968992248062,
+      "source": "live-station",
+      "station": "Jericho Sailing Centre (beach)",
+      "regime": "mixed",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-11T17:54:37.451Z"
     },
     {
       "spot": "jericho-spanish-banks",
@@ -3164,19 +3177,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-11-25T21:27:14.576Z"
-    },
-    {
-      "spot": "jericho-spanish-banks",
-      "time": "2026-11-25T10:00",
-      "forecasted": 16.5,
-      "actual": 11.3,
-      "ratio": 0.6848484848484849,
-      "source": "live-station",
-      "station": "Jericho Sailing Centre (beach)",
-      "regime": "mixed",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-25T17:05:31.331Z"
     },
     {
       "spot": "squamish-spit",
