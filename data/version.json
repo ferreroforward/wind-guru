@@ -1,5 +1,5 @@
 {
-  "version": "3c5c930",
-  "message": "Merge branch 'now-prod'",
-  "deployed_at": "2026-12-11T17:25:34Z"
+  "version": "5f5cf69",
+  "message": "AI chat fixes from the Dec 11 feedback review: Tsawwassen SIDE note on every hour of the AI snapshot plus a rule to always name the side (WNW counts as NW, offshore on the south side); 3rd Avenue and Centennial mean Boundary Bay, Acadia Beach uses Jericho; Ferry Terminal falls back to the newest SWOB reading when EC's hourly page is empty; rating line reads 'Was this right? Your rating helps tune Wind Guru AI.'",
+  "deployed_at": "2026-12-11T17:52:40Z"
 }
