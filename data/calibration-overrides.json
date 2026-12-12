@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:43:56.440Z",
+  "generated_at": "2026-12-12T16:30:51.361Z",
   "min_samples": 2,
   "min_rider_reports": 5,
   "min_rider_days": 2,
@@ -62,19 +62,19 @@
     "porteau-cove": {
       "general": {
         "sample_size": 20,
-        "rider_reports": 3,
-        "live_checks": 17,
-        "avg_ratio": 1.39,
-        "multiplier": 1.39,
-        "note": "Based on 20 total data points (3 rider reports, 17 live-station checks): actual wind averaged 139% of what was forecasted (rider reports weighted 3x a station check)."
+        "rider_reports": 4,
+        "live_checks": 16,
+        "avg_ratio": 1.37,
+        "multiplier": 1.37,
+        "note": "Based on 20 total data points (4 rider reports, 16 live-station checks): actual wind averaged 137% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "synoptic": {
-        "sample_size": 10,
+        "sample_size": 9,
         "rider_reports": 0,
-        "live_checks": 10,
+        "live_checks": 9,
         "avg_ratio": 1.09,
         "multiplier": 1.09,
-        "note": "Based on 10 synoptic data points (0 rider reports, 10 live-station checks): actual wind averaged 109% of what was forecasted (rider reports weighted 3x a station check)."
+        "note": "Based on 9 synoptic data points (0 rider reports, 9 live-station checks): actual wind averaged 109% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "outflow": {
         "sample_size": 3,
