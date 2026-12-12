@@ -1,5 +1,5 @@
 {
-  "version": "9fe25b8",
-  "message": "Tap a dial or a map pin for today's graph of that station (wind, gust, direction arrows, 12kt line): halibutbank.ca hourly history in the browser, the Squamish terminal through the chat worker's new GET /day, plus the newest live reading",
-  "deployed_at": "2026-12-11T22:01:26Z"
+  "version": "528691c",
+  "message": "Top of the page: up to four ranked cards (#1 to #4) for the spots with the best odds for the picked range, each with its good hours, wind and odds; tap to jump to the spot; the message stays when nothing reaches the range; Foil assist ranks by waves",
+  "deployed_at": "2026-12-12T07:36:44Z"
 }
