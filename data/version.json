@@ -1,5 +1,5 @@
 {
-  "version": "b59d721",
-  "message": "Report pop up: never starts on a spot the rider didn't pick (the Now page used to start on the best spot); says 'No spot nearby: please pick' and what's missing before Send",
-  "deployed_at": "2026-12-13T18:16:55Z"
+  "version": "a04e7c2",
+  "message": "Alert emails: WindLocal colours, a See the live wind button, a short coffee note (alerts cost money to send), Squamish go signal in plain words first",
+  "deployed_at": "2026-12-13T18:33:21Z"
 }
