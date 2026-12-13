@@ -1,5 +1,5 @@
 {
-  "version": "a04e7c2",
-  "message": "Alert emails: WindLocal colours, a See the live wind button, a short coffee note (alerts cost money to send), Squamish go signal in plain words first",
-  "deployed_at": "2026-12-13T18:33:21Z"
+  "version": "a20253c",
+  "message": "Review fixes: stale forecast warning shows again; report worker only takes the site's own reports (plus an hourly cap and a bot field) and lists open, non test ones; riding hours start at first light; picks and headline only look ahead today; Vancouver minus Pemberton wording on the Porteau lines; one outflow band for both pages; chat pairs pressure readings by date; Now page never reloads during a report; Steveston can be reported from its own hour; a missing map library keeps the saved forecast; no skill levels in spots or data; tides follow ft | m; alert sign ups need the site's origin, plus addresses share the cap, no Squamish outflow emails from All riding stations; old report form removed; leftover text",
+  "deployed_at": "2026-12-13T19:27:09Z"
 }
