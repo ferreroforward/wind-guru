@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:35:26.477Z",
+  "updated_at": "2026-12-14T08:47:25.767Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -619,6 +619,19 @@
     },
     {
       "spot": "porteau-cove",
+      "time": "2026-12-14T01:00",
+      "forecasted": 0,
+      "actual": 9.9,
+      "ratio": 1.98,
+      "source": "live-station",
+      "station": "Pam Rocks (Howe Sound entrance)",
+      "regime": "calm",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-14T08:47:25.767Z"
+    },
+    {
+      "spot": "porteau-cove",
       "time": "2026-12-13T20:00",
       "forecasted": 0,
       "actual": 11.1,
@@ -1125,19 +1138,6 @@
       "checked_at": "2026-12-03T15:45:01.838Z"
     },
     {
-      "spot": "porteau-cove",
-      "time": "2026-12-03T07:00",
-      "forecasted": 4.2,
-      "actual": 9.9,
-      "ratio": 1.98,
-      "source": "live-station",
-      "station": "Pam Rocks (Howe Sound entrance)",
-      "regime": "calm",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-12-03T14:51:15.713Z"
-    },
-    {
       "spot": "white-rock-east",
       "time": "2026-11-04T10:00",
       "forecasted": 3.3,
@@ -1370,6 +1370,19 @@
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 56%, so spread between models likely explains some of the gap.",
       "checked_at": "2026-08-28T02:19:42.599Z"
+    },
+    {
+      "spot": "garry-point",
+      "time": "2026-12-14T01:00",
+      "forecasted": 12.5,
+      "actual": 13,
+      "ratio": 1.04,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-14T08:47:25.767Z"
     },
     {
       "spot": "garry-point",
@@ -1879,17 +1892,17 @@
       "checked_at": "2026-12-07T04:55:55.041Z"
     },
     {
-      "spot": "garry-point",
-      "time": "2026-12-06T18:00",
-      "forecasted": 10.8,
-      "actual": 11.1,
-      "ratio": 1.0277777777777777,
+      "spot": "tsawwassen-south",
+      "time": "2026-12-14T01:00",
+      "forecasted": 8.4,
+      "actual": 10.8,
+      "ratio": 1.2857142857142858,
       "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-12-07T01:31:33.503Z"
+      "station": "Tsawwassen Ferry Terminal",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-14T08:47:25.767Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2397,19 +2410,6 @@
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 77%, so spread between models likely explains some of the gap.",
       "checked_at": "2026-10-23T02:18:27.650Z"
-    },
-    {
-      "spot": "tsawwassen-south",
-      "time": "2026-10-22T15:00",
-      "forecasted": 14.3,
-      "actual": 15.7,
-      "ratio": 1.0979020979020977,
-      "source": "live-station",
-      "station": "Tsawwassen Ferry Terminal",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-10-22T22:27:17.879Z"
     },
     {
       "spot": "crescent-beach",
