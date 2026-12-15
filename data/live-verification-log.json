@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:45:09.821Z",
+  "updated_at": "2026-12-15T22:58:01.019Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -108,7 +108,7 @@
       "regime": "calm",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-12-15T22:45:09.821Z"
+      "checked_at": "2026-12-15T22:58:01.019Z"
     },
     {
       "spot": "erwin-park",
@@ -628,7 +628,7 @@
       "regime": "mixed",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-12-15T22:45:09.821Z"
+      "checked_at": "2026-12-15T22:58:01.019Z"
     },
     {
       "spot": "porteau-cove",
@@ -1382,7 +1382,7 @@
       "regime": "mixed",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
-      "checked_at": "2026-12-15T22:45:09.821Z"
+      "checked_at": "2026-12-15T22:58:01.019Z"
     },
     {
       "spot": "garry-point",
@@ -2669,7 +2669,7 @@
       "regime": "mixed",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-12-15T22:45:09.821Z"
+      "checked_at": "2026-12-15T22:58:01.019Z"
     },
     {
       "spot": "jericho-spanish-banks",
