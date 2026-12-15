@@ -1,5 +1,5 @@
 {
-  "version": "f239e0a",
-  "message": "Waves under the wind graph when a wave station's dial or pin is tapped (English Bay, Halibut Bank, Crescent, Southern Georgia Strait): height in feet with the seconds between waves, same halibutbank.ca buoy history as the wind; the AI chat gets the English Bay and Halibut Bank waves too; the station pop up scrolls on short screens",
-  "deployed_at": "2026-12-15T01:18:05Z"
+  "version": "b670963",
+  "message": "Live updates: Ambleside and Dundarave from the English Bay buoy (SW round to NW, 14+, a neighbour must agree); the headline says it's the forecast's view, with a line under it when a spot is live on",
+  "deployed_at": "2026-12-15T22:56:27Z"
 }
