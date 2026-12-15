@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-14T02:09:41.141Z",
+  "updated_at": "2026-12-15T07:54:44.889Z",
   "note": "Applied on top of mos-coefficients.json by applyMos (rules.js); see recentAdjustment in scripts/mos-train.mjs.",
   "points": {
     "garry": {
-      "bias_kt": -0.35,
-      "offset_kt": 0.22,
+      "bias_kt": -0.27,
+      "offset_kt": 0.17,
       "sigma_scale": 1,
-      "hours_bias": 167,
-      "hours_spread": 696
+      "hours_bias": 161,
+      "hours_spread": 691
     },
     "erwin": {
-      "bias_kt": -2.38,
-      "offset_kt": 1.33,
-      "sigma_scale": 1.13,
-      "hours_bias": 127,
-      "hours_spread": 495
+      "bias_kt": -2.03,
+      "offset_kt": 1.11,
+      "sigma_scale": 1.09,
+      "hours_bias": 120,
+      "hours_spread": 470
     },
     "tsaw": {
-      "bias_kt": -0.14,
-      "offset_kt": 0.09,
+      "bias_kt": -0.41,
+      "offset_kt": 0.24,
       "sigma_scale": 1,
-      "hours_bias": 154,
-      "hours_spread": 593
+      "hours_bias": 150,
+      "hours_spread": 591
     },
     "pamrocks": {
-      "bias_kt": -0.88,
-      "offset_kt": 0.52,
-      "sigma_scale": 1.3,
-      "hours_bias": 143,
-      "hours_spread": 659
+      "bias_kt": -1.24,
+      "offset_kt": 0.75,
+      "sigma_scale": 1.28,
+      "hours_bias": 151,
+      "hours_spread": 666
     }
   }
 }
