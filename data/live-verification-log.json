@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:43:56.968Z",
+  "updated_at": "2026-12-15T14:50:32.452Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -100,15 +100,15 @@
     {
       "spot": "erwin-park",
       "time": "2026-12-15T07:00",
-      "forecasted": 13.8,
+      "forecasted": 14.1,
       "actual": 29.9,
-      "ratio": 2.1666666666666665,
+      "ratio": 2.120567375886525,
       "source": "live-station",
       "station": "Point Atkinson",
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-15T14:43:56.968Z"
+      "checked_at": "2026-12-15T14:50:32.452Z"
     },
     {
       "spot": "erwin-park",
@@ -1374,15 +1374,15 @@
     {
       "spot": "garry-point",
       "time": "2026-12-15T07:00",
-      "forecasted": 21.2,
+      "forecasted": 21.5,
       "actual": 21,
-      "ratio": 0.9905660377358491,
+      "ratio": 0.9767441860465116,
       "source": "live-station",
       "station": "Sand Heads",
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-15T14:43:56.968Z"
+      "checked_at": "2026-12-15T14:50:32.452Z"
     },
     {
       "spot": "garry-point",
@@ -1894,15 +1894,15 @@
     {
       "spot": "tsawwassen-south",
       "time": "2026-12-15T07:00",
-      "forecasted": 19.6,
+      "forecasted": 19.9,
       "actual": 23.2,
-      "ratio": 1.183673469387755,
+      "ratio": 1.1658291457286432,
       "source": "live-station",
       "station": "Tsawwassen Ferry Terminal",
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-15T14:43:56.968Z"
+      "checked_at": "2026-12-15T14:50:32.452Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2661,15 +2661,15 @@
     {
       "spot": "jericho-spanish-banks",
       "time": "2026-12-15T07:00",
-      "forecasted": 21.7,
+      "forecasted": 22.3,
       "actual": 25.2,
-      "ratio": 1.1612903225806452,
+      "ratio": 1.1300448430493273,
       "source": "live-station",
       "station": "Jericho Sailing Centre (beach)",
       "regime": "synoptic",
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 68%, so spread between models likely explains some of the gap. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-12-15T14:43:56.968Z"
+      "checked_at": "2026-12-15T14:50:32.452Z"
     },
     {
       "spot": "jericho-spanish-banks",
