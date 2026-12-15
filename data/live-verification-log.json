@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:52:56.628Z",
+  "updated_at": "2026-12-15T14:43:56.968Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -96,6 +96,19 @@
       "station": "White Rock, BC",
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-15T03:05:00.396Z"
+    },
+    {
+      "spot": "erwin-park",
+      "time": "2026-12-15T07:00",
+      "forecasted": 13.8,
+      "actual": 29.9,
+      "ratio": 2.1666666666666665,
+      "source": "live-station",
+      "station": "Point Atkinson",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-15T14:43:56.968Z"
     },
     {
       "spot": "erwin-park",
@@ -603,19 +616,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
       "checked_at": "2026-12-06T20:11:24.070Z"
-    },
-    {
-      "spot": "erwin-park",
-      "time": "2026-12-06T10:00",
-      "forecasted": 4,
-      "actual": 8.9,
-      "ratio": 1.78,
-      "source": "live-station",
-      "station": "Point Atkinson",
-      "regime": "calm",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-12-06T17:11:17.670Z"
     },
     {
       "spot": "porteau-cove",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-15T07:00",
+      "forecasted": 21.2,
+      "actual": 21,
+      "ratio": 0.9905660377358491,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-15T14:43:56.968Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-15T02:00",
       "forecasted": 19.4,
       "actual": 29.9,
@@ -1879,17 +1892,17 @@
       "checked_at": "2026-12-08T19:28:03.738Z"
     },
     {
-      "spot": "garry-point",
-      "time": "2026-12-08T08:00",
-      "forecasted": 14.5,
-      "actual": 20,
-      "ratio": 1.3793103448275863,
+      "spot": "tsawwassen-south",
+      "time": "2026-12-15T07:00",
+      "forecasted": 19.6,
+      "actual": 23.2,
+      "ratio": 1.183673469387755,
       "source": "live-station",
-      "station": "Sand Heads",
+      "station": "Tsawwassen Ferry Terminal",
       "regime": "synoptic",
-      "mismatch": true,
-      "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 73%, so spread between models likely explains some of the gap.",
-      "checked_at": "2026-12-08T15:03:59.187Z"
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-15T14:43:56.968Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2399,19 +2412,6 @@
       "checked_at": "2026-10-24T20:55:50.017Z"
     },
     {
-      "spot": "tsawwassen-south",
-      "time": "2026-10-24T09:00",
-      "forecasted": 7.6,
-      "actual": 8.1,
-      "ratio": 1.0657894736842106,
-      "source": "live-station",
-      "station": "Tsawwassen Ferry Terminal",
-      "regime": "mixed",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-10-24T16:27:42.528Z"
-    },
-    {
       "spot": "crescent-beach",
       "time": "2026-11-04T10:00",
       "forecasted": 6.2,
@@ -2657,6 +2657,19 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-29T20:09:05.755Z"
+    },
+    {
+      "spot": "jericho-spanish-banks",
+      "time": "2026-12-15T07:00",
+      "forecasted": 21.7,
+      "actual": 25.2,
+      "ratio": 1.1612903225806452,
+      "source": "live-station",
+      "station": "Jericho Sailing Centre (beach)",
+      "regime": "synoptic",
+      "mismatch": true,
+      "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 68%, so spread between models likely explains some of the gap. This hour already had a rider-feedback adjustment applied.",
+      "checked_at": "2026-12-15T14:43:56.968Z"
     },
     {
       "spot": "jericho-spanish-banks",
@@ -3164,19 +3177,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-12-07T01:31:33.503Z"
-    },
-    {
-      "spot": "jericho-spanish-banks",
-      "time": "2026-12-06T13:00",
-      "forecasted": 9.4,
-      "actual": 8.7,
-      "ratio": 0.9255319148936169,
-      "source": "live-station",
-      "station": "Jericho Sailing Centre (beach)",
-      "regime": "mixed",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-12-06T20:11:24.070Z"
     },
     {
       "spot": "squamish-spit",
