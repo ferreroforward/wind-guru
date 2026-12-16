@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:44:52.938Z",
+  "updated_at": "2026-12-16T20:49:55.487Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -100,15 +100,15 @@
     {
       "spot": "erwin-park",
       "time": "2026-12-16T13:00",
-      "forecasted": 11.3,
+      "forecasted": 10.7,
       "actual": 9.9,
-      "ratio": 0.8761061946902655,
+      "ratio": 0.9252336448598132,
       "source": "live-station",
       "station": "Point Atkinson",
       "regime": "outflow",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-16T20:44:52.938Z"
+      "checked_at": "2026-12-16T20:49:55.487Z"
     },
     {
       "spot": "erwin-park",
@@ -628,7 +628,7 @@
       "regime": "outflow",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-16T20:44:52.938Z"
+      "checked_at": "2026-12-16T20:49:55.487Z"
     },
     {
       "spot": "porteau-cove",
@@ -1374,15 +1374,15 @@
     {
       "spot": "garry-point",
       "time": "2026-12-16T13:00",
-      "forecasted": 13.8,
+      "forecasted": 13.7,
       "actual": 21,
-      "ratio": 1.5217391304347825,
+      "ratio": 1.5328467153284673,
       "source": "live-station",
       "station": "Sand Heads",
       "regime": "synoptic",
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 59%, so spread between models likely explains some of the gap. Models disagreed sharply with each other, a known low-confidence signature.",
-      "checked_at": "2026-12-16T20:44:52.938Z"
+      "checked_at": "2026-12-16T20:49:55.487Z"
     },
     {
       "spot": "garry-point",
@@ -1902,7 +1902,7 @@
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-16T20:44:52.938Z"
+      "checked_at": "2026-12-16T20:49:55.487Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2669,7 +2669,7 @@
       "regime": "mixed",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-12-16T20:44:52.938Z"
+      "checked_at": "2026-12-16T20:49:55.487Z"
     },
     {
       "spot": "jericho-spanish-banks",
