@@ -1,5 +1,5 @@
 {
-  "version": "5534723",
-  "message": "Merge remote-tracking branch 'origin/main' into now-prod",
-  "deployed_at": "2026-12-16T16:34:56Z"
+  "version": "4977940",
+  "message": "Owner watch email: the daytime watch's rules in the chat worker's 10 minute cron, emailed to WATCH_EMAIL (a Cloudflare variable, not in the repo): live update posts, 20kt+ spots, the forecast's pick running behind, pressure swings and Pam Rocks flips",
+  "deployed_at": "2026-12-16T17:16:54Z"
 }
