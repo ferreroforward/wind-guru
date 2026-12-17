@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:49:59.729Z",
+  "updated_at": "2026-12-17T17:53:39.574Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -108,7 +108,7 @@
       "regime": "outflow",
       "mismatch": true,
       "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
-      "checked_at": "2026-12-17T17:49:59.729Z"
+      "checked_at": "2026-12-17T17:53:39.574Z"
     },
     {
       "spot": "erwin-park",
@@ -628,7 +628,7 @@
       "regime": "calm",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-12-17T17:49:59.729Z"
+      "checked_at": "2026-12-17T17:53:39.574Z"
     },
     {
       "spot": "porteau-cove",
@@ -1382,7 +1382,7 @@
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-17T17:49:59.729Z"
+      "checked_at": "2026-12-17T17:53:39.574Z"
     },
     {
       "spot": "garry-point",
@@ -1902,7 +1902,7 @@
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-17T17:49:59.729Z"
+      "checked_at": "2026-12-17T17:53:39.574Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2669,7 +2669,7 @@
       "regime": "mixed",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-12-17T17:49:59.729Z"
+      "checked_at": "2026-12-17T17:53:39.574Z"
     },
     {
       "spot": "jericho-spanish-banks",
