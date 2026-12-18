@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:22:22.063Z",
+  "updated_at": "2026-12-18T06:52:00.325Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -96,6 +96,19 @@
       "station": "White Rock, BC",
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-15T03:05:00.396Z"
+    },
+    {
+      "spot": "erwin-park",
+      "time": "2026-12-17T23:00",
+      "forecasted": 12.3,
+      "actual": 20,
+      "ratio": 1.6260162601626016,
+      "source": "live-station",
+      "station": "Point Atkinson",
+      "regime": "outflow",
+      "mismatch": true,
+      "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
+      "checked_at": "2026-12-18T06:52:00.325Z"
     },
     {
       "spot": "erwin-park",
@@ -605,17 +618,17 @@
       "checked_at": "2026-12-09T18:40:57.860Z"
     },
     {
-      "spot": "erwin-park",
-      "time": "2026-12-09T10:00",
-      "forecasted": 8.9,
-      "actual": 15,
-      "ratio": 1.6853932584269662,
+      "spot": "porteau-cove",
+      "time": "2026-12-17T23:00",
+      "forecasted": 20.9,
+      "actual": 22.9,
+      "ratio": 1.0956937799043063,
       "source": "live-station",
-      "station": "Point Atkinson",
-      "regime": "outflow",
-      "mismatch": true,
-      "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
-      "checked_at": "2026-12-09T17:15:00.389Z"
+      "station": "Pam Rocks (Howe Sound entrance)",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-18T06:52:00.325Z"
     },
     {
       "spot": "porteau-cove",
@@ -1125,19 +1138,6 @@
       "checked_at": "2026-12-10T00:54:25.826Z"
     },
     {
-      "spot": "porteau-cove",
-      "time": "2026-12-09T15:00",
-      "forecasted": 0,
-      "actual": 8,
-      "ratio": 1.6,
-      "source": "live-station",
-      "station": "Pam Rocks (Howe Sound entrance)",
-      "regime": "calm",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-12-09T22:06:40.093Z"
-    },
-    {
       "spot": "white-rock-east",
       "time": "2026-11-04T10:00",
       "forecasted": 3.3,
@@ -1370,6 +1370,19 @@
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 56%, so spread between models likely explains some of the gap.",
       "checked_at": "2026-08-28T02:19:42.599Z"
+    },
+    {
+      "spot": "garry-point",
+      "time": "2026-12-17T23:00",
+      "forecasted": 23.5,
+      "actual": 20,
+      "ratio": 0.851063829787234,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-18T06:52:00.325Z"
     },
     {
       "spot": "garry-point",
@@ -1879,17 +1892,17 @@
       "checked_at": "2026-12-11T16:28:29.600Z"
     },
     {
-      "spot": "garry-point",
-      "time": "2026-12-11T05:00",
-      "forecasted": 13.4,
-      "actual": 14,
-      "ratio": 1.044776119402985,
+      "spot": "tsawwassen-south",
+      "time": "2026-12-17T23:00",
+      "forecasted": 21,
+      "actual": 21.6,
+      "ratio": 1.0285714285714287,
       "source": "live-station",
-      "station": "Sand Heads",
+      "station": "Tsawwassen Ferry Terminal",
       "regime": "synoptic",
       "mismatch": false,
       "reasoning": null,
-      "checked_at": "2026-12-11T12:35:17.283Z"
+      "checked_at": "2026-12-18T06:52:00.325Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2399,19 +2412,6 @@
       "checked_at": "2026-12-10T11:51:00.055Z"
     },
     {
-      "spot": "tsawwassen-south",
-      "time": "2026-12-10T01:00",
-      "forecasted": 21.7,
-      "actual": 21.1,
-      "ratio": 0.9723502304147467,
-      "source": "live-station",
-      "station": "Tsawwassen Ferry Terminal",
-      "regime": "synoptic",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-12-10T08:37:57.049Z"
-    },
-    {
       "spot": "crescent-beach",
       "time": "2026-11-04T10:00",
       "forecasted": 6.2,
@@ -2657,6 +2657,19 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-29T20:09:05.755Z"
+    },
+    {
+      "spot": "jericho-spanish-banks",
+      "time": "2026-12-17T23:00",
+      "forecasted": 15.7,
+      "actual": 8.7,
+      "ratio": 0.554140127388535,
+      "source": "live-station",
+      "station": "Jericho Sailing Centre (beach)",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. Models disagreed sharply with each other, a known low-confidence signature. This hour already had a rider-feedback adjustment applied.",
+      "checked_at": "2026-12-18T06:52:00.325Z"
     },
     {
       "spot": "jericho-spanish-banks",
@@ -3166,17 +3179,17 @@
       "checked_at": "2026-12-10T04:26:21.758Z"
     },
     {
-      "spot": "jericho-spanish-banks",
-      "time": "2026-12-09T17:00",
-      "forecasted": 12.9,
-      "actual": 7.8,
-      "ratio": 0.6046511627906976,
+      "spot": "squamish-spit",
+      "time": "2026-12-17T23:00",
+      "forecasted": 12.1,
+      "actual": 4.5,
+      "ratio": 0.37190082644628103,
       "source": "live-station",
-      "station": "Jericho Sailing Centre (beach)",
+      "station": "Squamish terminal sensor (Kiteloop)",
       "regime": "mixed",
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-12-10T00:54:25.826Z"
+      "checked_at": "2026-12-18T06:52:00.325Z"
     },
     {
       "spot": "squamish-spit",
@@ -3684,19 +3697,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high. This hour already had a rider-feedback adjustment applied.",
       "checked_at": "2026-11-26T09:43:09.259Z"
-    },
-    {
-      "spot": "squamish-spit",
-      "time": "2026-11-25T22:00",
-      "forecasted": 13.5,
-      "actual": 12.6,
-      "ratio": 0.9333333333333333,
-      "source": "live-station",
-      "station": "Squamish terminal sensor (Kiteloop)",
-      "regime": "mixed",
-      "mismatch": false,
-      "reasoning": null,
-      "checked_at": "2026-11-26T05:44:27.469Z"
     }
   ]
 }
