@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:12:42.001Z",
+  "updated_at": "2026-12-19T02:54:58.916Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-18T19:00",
+      "forecasted": 10.5,
+      "actual": 15,
+      "ratio": 1.4285714285714286,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-19T02:54:58.916Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-18T16:00",
       "forecasted": 10.4,
       "actual": 15,
@@ -1877,19 +1890,6 @@
       "mismatch": false,
       "reasoning": null,
       "checked_at": "2026-12-13T04:10:17.406Z"
-    },
-    {
-      "spot": "garry-point",
-      "time": "2026-12-11T22:00",
-      "forecasted": 12.6,
-      "actual": 8,
-      "ratio": 0.6349206349206349,
-      "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "synoptic",
-      "mismatch": true,
-      "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 38%, so spread between models likely explains some of the gap.",
-      "checked_at": "2026-12-12T05:36:04.979Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -3180,6 +3180,19 @@
     },
     {
       "spot": "squamish-spit",
+      "time": "2026-12-18T19:00",
+      "forecasted": 5.7,
+      "actual": 15.5,
+      "ratio": 2.719298245614035,
+      "source": "live-station",
+      "station": "Squamish terminal sensor (Kiteloop)",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
+      "checked_at": "2026-12-19T02:54:58.916Z"
+    },
+    {
+      "spot": "squamish-spit",
       "time": "2026-12-18T16:00",
       "forecasted": 11.2,
       "actual": 15.7,
@@ -3684,19 +3697,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
       "checked_at": "2026-11-28T19:47:17.378Z"
-    },
-    {
-      "spot": "squamish-spit",
-      "time": "2026-11-26T22:00",
-      "forecasted": 8.5,
-      "actual": 14.6,
-      "ratio": 1.7176470588235293,
-      "source": "live-station",
-      "station": "Squamish terminal sensor (Kiteloop)",
-      "regime": "mixed",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. This hour already had a rider-feedback adjustment applied.",
-      "checked_at": "2026-11-27T05:39:25.781Z"
     }
   ]
 }
