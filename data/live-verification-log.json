@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:39:22.172Z",
+  "updated_at": "2026-12-20T06:43:27.725Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -96,6 +96,19 @@
       "station": "White Rock, BC",
       "reasoning": "Forecast showed calm/mixed and live wind came in lighter still — models were on the right track, just a bit high.",
       "checked_at": "2026-08-15T03:05:00.396Z"
+    },
+    {
+      "spot": "erwin-park",
+      "time": "2026-12-19T23:00",
+      "forecasted": 6.2,
+      "actual": 8,
+      "ratio": 1.2903225806451613,
+      "source": "live-station",
+      "station": "Point Atkinson",
+      "regime": "mixed",
+      "mismatch": true,
+      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
+      "checked_at": "2026-12-20T06:43:27.725Z"
     },
     {
       "spot": "erwin-park",
@@ -603,19 +616,6 @@
       "mismatch": true,
       "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
       "checked_at": "2026-12-09T22:06:40.093Z"
-    },
-    {
-      "spot": "erwin-park",
-      "time": "2026-12-09T13:00",
-      "forecasted": 8.2,
-      "actual": 15,
-      "ratio": 1.829268292682927,
-      "source": "live-station",
-      "station": "Point Atkinson",
-      "regime": "outflow",
-      "mismatch": true,
-      "reasoning": "Forecast called outflow but under-shot it — the real pressure gradient may be stronger than the reference stations captured.",
-      "checked_at": "2026-12-09T20:37:21.613Z"
     },
     {
       "spot": "porteau-cove",
@@ -1373,6 +1373,19 @@
     },
     {
       "spot": "garry-point",
+      "time": "2026-12-19T23:00",
+      "forecasted": 10.9,
+      "actual": 7,
+      "ratio": 0.6422018348623852,
+      "source": "live-station",
+      "station": "Sand Heads",
+      "regime": "synoptic",
+      "mismatch": true,
+      "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 27%, so spread between models likely explains some of the gap. Models disagreed sharply with each other, a known low-confidence signature.",
+      "checked_at": "2026-12-20T06:43:27.725Z"
+    },
+    {
+      "spot": "garry-point",
       "time": "2026-12-19T19:00",
       "forecasted": 14.3,
       "actual": 11.1,
@@ -1879,17 +1892,17 @@
       "checked_at": "2026-12-14T03:35:26.477Z"
     },
     {
-      "spot": "garry-point",
-      "time": "2026-12-13T09:00",
-      "forecasted": 9.8,
-      "actual": 12.1,
-      "ratio": 1.2346938775510203,
+      "spot": "tsawwassen-south",
+      "time": "2026-12-19T23:00",
+      "forecasted": 10.7,
+      "actual": 9.7,
+      "ratio": 0.9065420560747663,
       "source": "live-station",
-      "station": "Sand Heads",
-      "regime": "mixed",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught. Models disagreed sharply with each other, a known low-confidence signature.",
-      "checked_at": "2026-12-13T16:38:24.450Z"
+      "station": "Tsawwassen Ferry Terminal",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-20T06:43:27.725Z"
     },
     {
       "spot": "tsawwassen-south",
@@ -2397,19 +2410,6 @@
       "mismatch": true,
       "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 58%, so spread between models likely explains some of the gap.",
       "checked_at": "2026-12-11T16:28:29.600Z"
-    },
-    {
-      "spot": "tsawwassen-south",
-      "time": "2026-12-11T05:00",
-      "forecasted": 10.1,
-      "actual": 12.4,
-      "ratio": 1.2277227722772277,
-      "source": "live-station",
-      "station": "Tsawwassen Ferry Terminal",
-      "regime": "synoptic",
-      "mismatch": true,
-      "reasoning": "Synoptic regime, but the magnitude missed — model agreement was 66%, so spread between models likely explains some of the gap.",
-      "checked_at": "2026-12-11T12:35:17.283Z"
     },
     {
       "spot": "crescent-beach",
