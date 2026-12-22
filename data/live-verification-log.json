@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:40:02.519Z",
+  "updated_at": "2026-12-22T07:40:34.876Z",
   "entries": [
     {
       "spot": "boundary-bay",
@@ -619,6 +619,19 @@
     },
     {
       "spot": "porteau-cove",
+      "time": "2026-12-22T00:00",
+      "forecasted": 24.7,
+      "actual": 25.1,
+      "ratio": 1.0161943319838058,
+      "source": "live-station",
+      "station": "Pam Rocks (Howe Sound entrance)",
+      "regime": "synoptic",
+      "mismatch": false,
+      "reasoning": null,
+      "checked_at": "2026-12-22T07:40:34.876Z"
+    },
+    {
+      "spot": "porteau-cove",
       "time": "2026-12-21T21:00",
       "forecasted": 18,
       "actual": 22,
@@ -1123,19 +1136,6 @@
       "mismatch": true,
       "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
       "checked_at": "2026-12-13T14:38:08.970Z"
-    },
-    {
-      "spot": "porteau-cove",
-      "time": "2026-12-13T03:00",
-      "forecasted": 0,
-      "actual": 9.9,
-      "ratio": 1.98,
-      "source": "live-station",
-      "station": "Pam Rocks (Howe Sound entrance)",
-      "regime": "calm",
-      "mismatch": true,
-      "reasoning": "Forecast showed calm/mixed but live wind is running well above that — likely an unmodeled local effect or a synoptic push none of the current signals caught.",
-      "checked_at": "2026-12-13T10:34:50.022Z"
     },
     {
       "spot": "white-rock-east",
