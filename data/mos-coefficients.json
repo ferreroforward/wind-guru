@@ -1,6 +1,6 @@
 {
  "about": "Per point learned correction (MOS). Speed = coef . [1, model speeds..., u, v, sin(2pi h/24), cos(2pi h/24)] with h the UTC hour and u,v the mean wind vector (kt, blowing toward, u=-s sin d, v=-s cos d) of the uv models. Error model: typical miss = err[0] + err[1]*speed; sigma = 1.2533 * that. Variants are tried in order; the first whose models are all present for the hour is used. Trained on previous day runs vs EC hourly obs, Sep 2025 to Sep 2026.",
- "trained": "2026-12-06",
+ "trained": "2027-01-01",
  "points": {
   "garry": {
    "station": "Sand Heads",
