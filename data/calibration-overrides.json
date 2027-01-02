@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:39:38.164Z",
+  "generated_at": "2027-01-02T00:57:48.725Z",
   "min_samples": 2,
   "min_rider_reports": 5,
   "min_rider_days": 2,
@@ -8,19 +8,19 @@
     "erwin-park": {
       "general": {
         "sample_size": 20,
-        "rider_reports": 1,
-        "live_checks": 19,
-        "avg_ratio": 1.33,
-        "multiplier": 1.33,
-        "note": "Based on 20 total data points (1 rider report, 19 live-station checks): actual wind averaged 133% of what was forecasted (rider reports weighted 3x a station check)."
+        "rider_reports": 0,
+        "live_checks": 20,
+        "avg_ratio": 1.36,
+        "multiplier": 1.36,
+        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 136% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "outflow": {
         "sample_size": 20,
         "rider_reports": 0,
         "live_checks": 20,
-        "avg_ratio": 1.38,
-        "multiplier": 1.38,
-        "note": "Based on 20 outflow data points (0 rider reports, 20 live-station checks): actual wind averaged 138% of what was forecasted (rider reports weighted 3x a station check)."
+        "avg_ratio": 1.4,
+        "multiplier": 1.4,
+        "note": "Based on 20 outflow data points (0 rider reports, 20 live-station checks): actual wind averaged 140% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "calm": {
         "sample_size": 2,
@@ -36,25 +36,17 @@
         "sample_size": 20,
         "rider_reports": 0,
         "live_checks": 20,
-        "avg_ratio": 0.93,
-        "multiplier": 0.93,
-        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 93% of what was forecasted (rider reports weighted 3x a station check)."
+        "avg_ratio": 0.94,
+        "multiplier": 0.94,
+        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 94% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "synoptic": {
         "sample_size": 20,
         "rider_reports": 0,
         "live_checks": 20,
-        "avg_ratio": 0.93,
-        "multiplier": 0.93,
-        "note": "Based on 20 synoptic data points (0 rider reports, 20 live-station checks): actual wind averaged 93% of what was forecasted (rider reports weighted 3x a station check)."
-      },
-      "mixed": {
-        "sample_size": 2,
-        "rider_reports": 0,
-        "live_checks": 2,
-        "avg_ratio": 1.19,
-        "multiplier": 1.19,
-        "note": "Based on 2 mixed data points (0 rider reports, 2 live-station checks): actual wind averaged 119% of what was forecasted (rider reports weighted 3x a station check)."
+        "avg_ratio": 0.94,
+        "multiplier": 0.94,
+        "note": "Based on 20 synoptic data points (0 rider reports, 20 live-station checks): actual wind averaged 94% of what was forecasted (rider reports weighted 3x a station check)."
       }
     },
     "boundary-bay": {
@@ -90,17 +82,17 @@
         "sample_size": 20,
         "rider_reports": 0,
         "live_checks": 20,
-        "avg_ratio": 0.43,
+        "avg_ratio": 0.45,
         "multiplier": 0.77,
-        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 43% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 20 data points so far -- the raw ratio would be 43%, softened to a 77% multiplier until more reports come in."
+        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 45% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 20 data points so far -- the raw ratio would be 45%, softened to a 77% multiplier until more reports come in."
       },
       "mixed": {
         "sample_size": 20,
         "rider_reports": 0,
         "live_checks": 20,
-        "avg_ratio": 0.44,
+        "avg_ratio": 0.45,
         "multiplier": 0.77,
-        "note": "Based on 20 mixed data points (0 rider reports, 20 live-station checks): actual wind averaged 44% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 20 data points so far -- the raw ratio would be 44%, softened to a 77% multiplier until more reports come in."
+        "note": "Based on 20 mixed data points (0 rider reports, 20 live-station checks): actual wind averaged 45% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 20 data points so far -- the raw ratio would be 45%, softened to a 77% multiplier until more reports come in."
       },
       "synoptic": {
         "sample_size": 3,
@@ -129,12 +121,12 @@
         "note": "Based on 5 calm data points (0 rider reports, 5 live-station checks): actual wind averaged 321% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 5 data points so far -- the raw ratio would be 321%, softened to a 136% multiplier until more reports come in."
       },
       "synoptic": {
-        "sample_size": 13,
+        "sample_size": 12,
         "rider_reports": 0,
-        "live_checks": 13,
-        "avg_ratio": 1.17,
-        "multiplier": 1.17,
-        "note": "Based on 13 synoptic data points (0 rider reports, 13 live-station checks): actual wind averaged 117% of what was forecasted (rider reports weighted 3x a station check)."
+        "live_checks": 12,
+        "avg_ratio": 1.18,
+        "multiplier": 1.18,
+        "note": "Based on 12 synoptic data points (0 rider reports, 12 live-station checks): actual wind averaged 118% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "outflow": {
         "sample_size": 8,
@@ -168,9 +160,9 @@
         "sample_size": 20,
         "rider_reports": 0,
         "live_checks": 20,
-        "avg_ratio": 0.86,
-        "multiplier": 0.86,
-        "note": "Based on 20 synoptic data points (0 rider reports, 20 live-station checks): actual wind averaged 86% of what was forecasted (rider reports weighted 3x a station check)."
+        "avg_ratio": 0.87,
+        "multiplier": 0.87,
+        "note": "Based on 20 synoptic data points (0 rider reports, 20 live-station checks): actual wind averaged 87% of what was forecasted (rider reports weighted 3x a station check)."
       }
     },
     "crescent-beach": {
