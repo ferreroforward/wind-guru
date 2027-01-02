@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:54:35.046Z",
+  "generated_at": "2027-01-02T07:57:23.435Z",
   "min_samples": 2,
   "min_rider_reports": 5,
   "min_rider_days": 2,
@@ -108,9 +108,17 @@
         "sample_size": 20,
         "rider_reports": 0,
         "live_checks": 20,
-        "avg_ratio": 1.48,
-        "multiplier": 1.45,
-        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 148% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 20 data points so far -- the raw ratio would be 148%, softened to a 145% multiplier until more reports come in."
+        "avg_ratio": 1.42,
+        "multiplier": 1.42,
+        "note": "Based on 20 total data points (0 rider reports, 20 live-station checks): actual wind averaged 142% of what was forecasted (rider reports weighted 3x a station check)."
+      },
+      "synoptic": {
+        "sample_size": 13,
+        "rider_reports": 0,
+        "live_checks": 13,
+        "avg_ratio": 1.18,
+        "multiplier": 1.18,
+        "note": "Based on 13 synoptic data points (0 rider reports, 13 live-station checks): actual wind averaged 118% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "calm": {
         "sample_size": 5,
@@ -119,14 +127,6 @@
         "avg_ratio": 3.21,
         "multiplier": 1.36,
         "note": "Based on 5 calm data points (0 rider reports, 5 live-station checks): actual wind averaged 321% of what was forecasted (rider reports weighted 3x a station check). Scaled toward no-adjustment since there's only 5 data points so far -- the raw ratio would be 321%, softened to a 136% multiplier until more reports come in."
-      },
-      "synoptic": {
-        "sample_size": 12,
-        "rider_reports": 0,
-        "live_checks": 12,
-        "avg_ratio": 1.18,
-        "multiplier": 1.18,
-        "note": "Based on 12 synoptic data points (0 rider reports, 12 live-station checks): actual wind averaged 118% of what was forecasted (rider reports weighted 3x a station check)."
       },
       "outflow": {
         "sample_size": 8,
